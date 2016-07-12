@@ -16,3 +16,10 @@ We have a list of linux VMs on the Virtual Wall, one per participant:
 In each of the VMs we have installed docker and installed the following docker container:
 
 * `sudo docker run -d --name spark --user root -v /mnt:/data -e GRANT_SUDO=yes -p 8888:8888 -p 4040:4040 jupyter/all-spark-notebook`
+
+* This container has a shared directory /mnt in the host VM and /data in the container
+* The port 8888 for the jupyter notebook is open
+* The port 4040 for the Spark UI is also open
+* You can access the notebook at http://ip:8888
+* The dataset with access logs of the LDF server is in unpacked in /mnt/ldflogs
+
