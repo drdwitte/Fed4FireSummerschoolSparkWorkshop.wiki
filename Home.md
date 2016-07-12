@@ -23,3 +23,5 @@ In each of the VMs we have installed docker and installed the following docker c
 * You can access the notebook at http://ip:8888
 * The dataset with access logs of the LDF server is in unpacked in /mnt/ldflogs
 
+* Download the notebook from this github repo and upload it in the notebook interface
+* You are all set: Good luck!
