@@ -21,7 +21,7 @@ In each of the VMs we have installed docker and installed the following docker c
 * The port 8888 for the jupyter notebook is open
 * The port 4040 for the Spark UI is also open
 * You can access the notebook at http://ip:8888
-* The dataset with access logs of the LDF server is in unpacked in /mnt/ldflogs
+* The dataset with access logs of the LDF server is in unpacked in `/mnt/ldflogs` (in the container this corresponds to `/data/ldflogs`)
 
 * Download the notebook from this github repo and upload it in the notebook interface
 * In the notebook open a terminal (top right: new > terminal)
