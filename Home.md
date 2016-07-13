@@ -4,24 +4,26 @@ We have a list of linux VMs on the Virtual Wall, one per participant:
 
 | ID        | pass           | ssh  |
 | ------------- |:-------------:| -----:|
-| 1 | GL4wbvmE |		ssh mmlab@193.190.127.168 |
-| 2 | I9Ndnw92 |		ssh mmlab@193.190.127.169 |
-| 3 | r2P6O1h1 |		ssh mmlab@193.190.127.172 |		
-| 4 | rdUVR7ZQ |		ssh mmlab@193.190.127.173 |
-| 5 | O9k75FMv |		ssh mmlab@193.190.127.174 |
-| 6 | tZX7ClgX |		ssh mmlab@193.190.127.176 |	
-| 7 | fsxf9ZJ2 |		ssh mmlab@193.190.127.177 |
-| 8 | 4arythE3 |		ssh mmlab@193.190.127.178 |
+| 1 | x |		ssh mmlab@x.y.z.w |
+| 2 | x |		ssh mmlab@x.y.z.w |
+| 3 | x |		ssh mmlab@x.y.z.w |		
+| 4 | x |		ssh mmlab@x.y.z.w |
+| 5 | x |		ssh mmlab@x.y.z.w |
+| 6 | x |		ssh mmlab@x.y.z.w |	
+| 7 | x |		ssh mmlab@x.y.z.w |
+| 8 | x |		ssh mmlab@x.y.z.w |
 
 In each of the VMs we have installed docker and installed the following docker container:
 
 * `sudo docker run -d --name spark --user root -v /mnt:/data -e GRANT_SUDO=yes -p 8888:8888 -p 4040:4040 jupyter/all-spark-notebook`
+* Note that the previous command can also be run from your personal laptop to have a local Spark environment!
 
 * This container has a shared directory /mnt in the host VM and /data in the container
 * The port 8888 for the jupyter notebook is open
 * The port 4040 for the Spark UI is also open
 * You can access the notebook at http://ip:8888
 * The dataset with access logs of the LDF server is in unpacked in `/mnt/ldflogs` (in the container this corresponds to `/data/ldflogs`)
+* NOTE: for home users, download the data: `wget https://s3-eu-west-1.amazonaws.com/dieterdwdatasets/access-oct14-jul15.log.zip`
 
 * Download the notebook from this github repo and upload it in the notebook interface
 * In the notebook open a terminal (top right: new > terminal)
